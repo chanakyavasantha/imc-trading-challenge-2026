@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="290.0" y="30" text-anchor="middle" font-size="18">Final Profit</text>
+<line x1="50" y1="370" x2="530.0" y2="370" stroke="#333"/>
+<line x1="50" y1="50" x2="50" y2="370" stroke="#333"/>
+<rect x="80.0" y="263.6" width="44.4" height="106.4" fill="#4C78A8"/>
+<text x="102.2" y="388" text-anchor="middle" font-size="12">132679</text>
+<text x="102.2" y="257.6" text-anchor="middle" font-size="12">1325.1</text>
+<rect x="160.0" y="269.0" width="44.4" height="101.0" fill="#4C78A8"/>
+<text x="182.2" y="388" text-anchor="middle" font-size="12">140325</text>
+<text x="182.2" y="263.0" text-anchor="middle" font-size="12">1257.6</text>
+<rect x="240.0" y="204.4" width="44.4" height="165.6" fill="#4C78A8"/>
+<text x="262.2" y="388" text-anchor="middle" font-size="12">140403</text>
+<text x="262.2" y="198.4" text-anchor="middle" font-size="12">2061.9</text>
+<rect x="320.0" y="199.3" width="44.4" height="170.7" fill="#4C78A8"/>
+<text x="342.2" y="388" text-anchor="middle" font-size="12">140825</text>
+<text x="342.2" y="193.3" text-anchor="middle" font-size="12">2124.6</text>
+<rect x="400.0" y="67.3" width="44.4" height="302.7" fill="#4C78A8"/>
+<text x="422.2" y="388" text-anchor="middle" font-size="12">171975</text>
+<text x="422.2" y="61.3" text-anchor="middle" font-size="12">3768.6</text>
+<rect x="480.0" y="50.0" width="44.4" height="320.0" fill="#4C78A8"/>
+<text x="502.2" y="388" text-anchor="middle" font-size="12">185549</text>
+<text x="502.2" y="44.0" text-anchor="middle" font-size="12">3983.6</text>
+<text x="810.0" y="30" text-anchor="middle" font-size="18">Max Drawdown</text>
+<line x1="570.0" y1="370" x2="1050.0" y2="370" stroke="#333"/>
+<line x1="570.0" y1="50" x2="570.0" y2="370" stroke="#333"/>
+<rect x="600.0" y="210.7" width="44.4" height="159.3" fill="#E45756"/>
+<text x="622.2" y="388" text-anchor="middle" font-size="12">132679</text>
+<text x="622.2" y="204.7" text-anchor="middle" font-size="12">105.4</text>
+<rect x="680.0" y="50.0" width="44.4" height="320.0" fill="#E45756"/>
+<text x="702.2" y="388" text-anchor="middle" font-size="12">140325</text>
+<text x="702.2" y="44.0" text-anchor="middle" font-size="12">211.7</text>
+<rect x="760.0" y="321.8" width="44.4" height="48.2" fill="#E45756"/>
+<text x="782.2" y="388" text-anchor="middle" font-size="12">140403</text>
+<text x="782.2" y="315.8" text-anchor="middle" font-size="12">31.9</text>
+<rect x="840.0" y="321.8" width="44.4" height="48.2" fill="#E45756"/>
+<text x="862.2" y="388" text-anchor="middle" font-size="12">140825</text>
+<text x="862.2" y="315.8" text-anchor="middle" font-size="12">31.9</text>
+<rect x="920.0" y="301.6" width="44.4" height="68.4" fill="#E45756"/>
+<text x="942.2" y="388" text-anchor="middle" font-size="12">171975</text>
+<text x="942.2" y="295.6" text-anchor="middle" font-size="12">45.3</text>
+<rect x="1000.0" y="328.3" width="44.4" height="41.7" fill="#E45756"/>
+<text x="1022.2" y="388" text-anchor="middle" font-size="12">185549</text>
+<text x="1022.2" y="322.3" text-anchor="middle" font-size="12">27.6</text>
+</svg>
